@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="A. Bhanu Kaushik profile banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#141b3a"/>
+      <stop offset="100%" stop-color="#0a2a2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7cf7d4"/>
+      <stop offset="50%" stop-color="#7aa7ff"/>
+      <stop offset="100%" stop-color="#c08bff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .name { font: 700 58px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #f5f7ff; letter-spacing: 1px; }
+    .sub  { font: 400 24px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #b8c4e3; }
+    .tag  { font: 600 16px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #0b1020; }
+    .mono { font: 400 15px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #8fdcc5; }
+    .float1 { animation: float1 8s ease-in-out infinite; }
+    .float2 { animation: float2 10s ease-in-out infinite; }
+    .float3 { animation: float3 7s ease-in-out infinite; }
+    .pulse  { animation: pulse 3s ease-in-out infinite; transform-origin: 980px 180px; }
+    .dash   { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 2.5s ease forwards; }
+    .fadein { opacity: 0; animation: fade 1.2s ease forwards; }
+    .d1 { animation-delay: .2s; } .d2 { animation-delay: .6s; } .d3 { animation-delay: 1s; }
+    .blink { animation: blink 1s step-end infinite; }
+    .orbit { animation: orbit 18s linear infinite; transform-origin: 980px 180px; }
+    @keyframes float1 { 0%,100%{ transform: translateY(0px) translateX(0px);} 50%{ transform: translateY(-18px) translateX(10px);} }
+    @keyframes float2 { 0%,100%{ transform: translateY(0px);} 50%{ transform: translateY(16px) translateX(-12px);} }
+    @keyframes float3 { 0%,100%{ transform: translateY(0px);} 50%{ transform: translateY(-10px) translateX(-8px);} }
+    @keyframes pulse  { 0%,100%{ transform: scale(1); opacity: .9;} 50%{ transform: scale(1.08); opacity: 1;} }
+    @keyframes draw   { to { stroke-dashoffset: 0; } }
+    @keyframes fade   { to { opacity: 1; } }
+    @keyframes blink  { 50% { opacity: 0; } }
+    @keyframes orbit  { from { transform: rotate(0deg);} to { transform: rotate(360deg);} }
+  </style>
+
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+
+  <!-- decorative orbs -->
+  <g class="float1"><circle cx="1030" cy="90" r="90" fill="#7aa7ff" fill-opacity="0.10"/><circle cx="1030" cy="90" r="60" fill="#7aa7ff" fill-opacity="0.10"/></g>
+  <g class="float2"><circle cx="180" cy="280" r="110" fill="#7cf7d4" fill-opacity="0.08"/></g>
+  <g class="float3"><circle cx="860" cy="290" r="70" fill="#c08bff" fill-opacity="0.10"/></g>
+
+  <!-- orbiting dots -->
+  <g class="orbit">
+    <circle cx="980" cy="90" r="5" fill="#7cf7d4" filter="url(#glow)"/>
+    <circle cx="1070" cy="180" r="4" fill="#c08bff" filter="url(#glow)"/>
+    <circle cx="890" cy="180" r="3" fill="#7aa7ff" filter="url(#glow)"/>
+  </g>
+
+  <!-- main accent ring -->
+  <g class="pulse">
+    <circle cx="980" cy="180" r="92" fill="none" stroke="url(#accent)" stroke-width="2.5" opacity="0.9"/>
+    <circle cx="980" cy="180" r="72" fill="none" stroke="#7cf7d4" stroke-width="1" opacity="0.35"/>
+    <circle cx="980" cy="180" r="52" fill="#7cf7d4" fill-opacity="0.06" stroke="#7cf7d4" stroke-opacity="0.25"/>
+    <path d="M980 132 L992 168 L1030 168 L999 190 L1011 226 L980 204 L949 226 L961 190 L930 168 L968 168 Z" fill="url(#accent)" opacity="0.9"/>
+  </g>
+
+  <!-- code window -->
+  <g class="fadein d2">
+    <rect x="760" y="238" width="330" height="86" rx="12" fill="#0d1328" stroke="#ffffff" stroke-opacity="0.10"/>
+    <circle cx="782" cy="256" r="5" fill="#ff7b72"/><circle cx="798" cy="256" r="5" fill="#ffa657"/><circle cx="814" cy="256" r="5" fill="#7cf7d4"/>
+    <text x="780" y="286" class="mono">const builder = "Bhanu";</text>
+    <text x="780" y="308" class="mono">build();<tspan class="blink">_</tspan></text>
+  </g>
+
+  <!-- left content -->
+  <g class="fadein d1">
+    <text x="72" y="118" class="name">A. Bhanu Kaushik</text>
+    <path class="dash" d="M74 136 L520 136" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <text x="74" y="178" class="sub">Building, learning, and shipping one idea at a time.</text>
+  </g>
+
+  <g class="fadein d3">
+    <rect x="74" y="214" rx="16" ry="16" width="118" height="34" fill="#7cf7d4"/>
+    <text x="98" y="236" class="tag">Developer</text>
+    <rect x="204" y="214" rx="16" ry="16" width="96" height="34" fill="#7aa7ff"/>
+    <text x="225" y="236" class="tag">Creator</text>
+    <rect x="312" y="214" rx="16" ry="16" width="96" height="34" fill="#c08bff"/>
+    <text x="332" y="236" class="tag">Learner</text>
+    <text x="74" y="292" class="sub" style="font-size:18px; fill:#93a4c8;">⚡ turning curiosity into code</text>
+  </g>
+</svg>
