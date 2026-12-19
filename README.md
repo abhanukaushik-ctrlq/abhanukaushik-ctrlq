@@ -3,64 +3,103 @@
 </div>
 
 <div align="center">
-  
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=7CF7D4&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+A.+Bhanu+Kaushik+%F0%9F%91%8B;I+build+things+for+the+web+and+beyond;I+love+clean+UI%2C+useful+tools%2C+and+smart+automation;Always+learning.+Always+shipping.)](https://git.io/typing-svg)
-
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=800&color=7CF7D4&center=true&vCenter=true&repeat=true&width=980&lines=Hey+there%2C+I'm+A.+Bhanu+Kaushik+%F0%9F%91%8B;I+design+and+build+clean%2C+useful+products;Web+Dev+%7C+Open+Source+%7C+AI%2FML+Curiosity;Turning+ideas+into+real%2C+working+projects+%E2%9A%A1" alt="Typing SVG" />
+  </a>
 </div>
 
 <p align="center">
-  <a href="https://github.com/abhanukaushik-ctrlq"><img src="https://komarev.com/ghpvc/?username=abhanukaushik-ctrlq&label=Profile%20views&color=7aa7ff&style=for-the-badge" alt="profile views" /></a>
-  <a href="https://github.com/abhanukaushik-ctrlq?tab=followers"><img src="https://img.shields.io/github/followers/abhanukaushik-ctrlq?style=for-the-badge&color=7cf7d4&labelColor=0b1020" alt="followers" /></a>
-  <a href="https://github.com/abhanukaushik-ctrlq?tab=repositories"><img src="https://img.shields.io/badge/Repos-Explore-c08bff?style=for-the-badge&labelColor=0b1020" alt="repos" /></a>
+  <a href="https://github.com/abhanukaushik-ctrlq"><img src="https://komarev.com/ghpvc/?username=abhanukaushik-ctrlq&label=PROFILE+VIEWS&color=7aa7ff&style=for-the-badge" alt="profile views" /></a>
+  <a href="https://github.com/abhanukaushik-ctrlq?tab=followers"><img src="https://img.shields.io/github/followers/abhanukaushik-ctrlq?style=for-the-badge&color=7cf7d4&labelColor=0b1020&logo=github" alt="followers" /></a>
+  <a href="https://github.com/abhanukaushik-ctrlq?tab=repositories"><img src="https://img.shields.io/github/stars/abhanukaushik-ctrlq?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=c08bff&labelColor=0b1020&logo=github" alt="stars" /></a>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="animated divider" />
 
-## 🧭 About Me
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-```js
+<table>
+<tr>
+<td width="58%">
+
+```ts
 const bhanu = {
   name: "A. Bhanu Kaushik",
-  username: "abhanukaushik-ctrlq",
-  focus: ["Web Development", "Problem Solving", "Open Source", "AI/ML experiments"],
-  currently: "Building projects that are useful, clean, and fun to use",
-  mindset: "Learn fast. Build real. Improve constantly.",
+  handle: "abhanukaushik-ctrlq",
+  role: "Developer & Builder",
+  focus: ["Web Development", "Open Source", "AI/ML Experiments", "UI/UX"],
+  currentlyBuilding: "Projects that are practical, polished, and fun",
+  learning: ["Better system design", "Cleaner architecture", "Sharper UX"],
+  motto: "Learn fast. Build real. Improve constantly.",
 };
 ```
 
-- 🔭 I like turning ideas into working products.
-- 🎨 I care about UI that feels smooth and alive.
-- 🌱 Currently exploring better systems, better design, and smarter tools.
-- 🤝 Open to collaborating on interesting projects.
+</td>
+<td width="42%">
 
----
+### ⚡ Quick Vibes
+- 🔭 Building things that solve real problems  
+- 🎨 Obsessed with clean, smooth UI  
+- 🌱 Always learning something new  
+- 🤝 Open to cool collaborations  
+- 💡 Curious mind, builder mindset  
 
-## 🛠️ Tech & Tools
+</td>
+</tr>
+</table>
+
+<img src="./assets/divider.svg" width="100%" alt="animated divider" />
+
+## 🎯 What I'm Up To
+
+- 🚀 Shipping projects and improving them step by step
+- 🧠 Exploring AI/ML + practical software ideas
+- 🛠️ Contributing and learning through open source
+- ✨ Making interfaces feel alive with thoughtful motion
+
+<img src="./assets/divider.svg" width="100%" alt="animated divider" />
+
+## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,express,git,github,linux,vscode,postgres,mongodb,docker&perline=8" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,express,git,github,linux,vscode,postgres,mongodb,docker,figma&perline=8" alt="Tech Stack" />
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-7cf7d4?style=flat-square&labelColor=0b1020" />
+  <img src="https://img.shields.io/badge/Focus-Open%20Source-7aa7ff?style=flat-square&labelColor=0b1020" />
+  <img src="https://img.shields.io/badge/Focus-AI%2FML-c08bff?style=flat-square&labelColor=0b1020" />
+  <img src="https://img.shields.io/badge/Focus-Clean%20UI-ffb86b?style=flat-square&labelColor=0b1020" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="animated divider" />
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=abhanukaushik-ctrlq&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=7" alt="GitHub trophies" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="animated divider" />
 
 ## 📊 GitHub Pulse
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abhanukaushik-ctrlq&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=7cf7d4&icon_color=7aa7ff&text_color=c9d1d9&ring_color=c08bff" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhanukaushik-ctrlq&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=7cf7d4&text_color=c9d1d9" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abhanukaushik-ctrlq&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=7cf7d4&icon_color=7aa7ff&text_color=c9d1d9&ring_color=c08bff&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhanukaushik-ctrlq&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1020&title_color=7cf7d4&text_color=c9d1d9&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=abhanukaushik-ctrlq&theme=tokyonight&hide_border=true&background=0B1020&ring=7CF7D4&fire=C08BFF&currStreakLabel=7AA7FF" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=abhanukaushik-ctrlq&theme=tokyonight&hide_border=true&background=0B1020&ring=7CF7D4&fire=C08BFF&currStreakLabel=7AA7FF&sideLabels=C9D1D9&dates=93A4C8" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhanukaushik-ctrlq&bg_color=0b1020&color=c9d1d9&line=7cf7d4&point=c08bff&area=true&hide_border=true" alt="activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhanukaushik-ctrlq&bg_color=0b1020&color=c9d1d9&line=7cf7d4&point=c08bff&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="activity graph" />
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="animated divider" />
 
-## 🐍 Contribution Animation
+## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -70,16 +109,14 @@ const bhanu = {
   </picture>
 </p>
 
-> The snake animation is generated from contributions by the included GitHub Action workflow.
+<img src="./assets/divider.svg" width="100%" alt="animated divider" />
 
----
-
-## ✨ A Little Motion
+## 💬 Dev Quote
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7cf7d4,50:7aa7ff,100:c08bff&height=120&section=footer&text=Let's%20Build%20Something%20Awesome&fontSize=28&fontColor=0b1020&animation=twinkling" alt="animated footer" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="dev quote" />
 </p>
 
 <div align="center">
-  <sub>Designed with motion, gradients, and curiosity.</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7cf7d4,50:7aa7ff,100:c08bff&height=140&section=footer&text=Let's%20Build%20Something%20Awesome&fontSize=30&fontColor=0b1020&animation=twinkling&fontAlignY=72" width="100%" alt="animated footer" />
 </div>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7cf7d4"/>
+      <stop offset="50%" stop-color="#7aa7ff"/>
+      <stop offset="100%" stop-color="#c08bff"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    .wave1{animation:move1 8s linear infinite;} .wave2{animation:move2 10s linear infinite;} .wave3{animation:move3 12s linear infinite;}
+    @keyframes move1{0%{transform:translateX(0)}100%{transform:translateX(-120px)}}
+    @keyframes move2{0%{transform:translateX(0)}100%{transform:translateX(120px)}}
+    @keyframes move3{0%{transform:translateX(0)}100%{transform:translateX(-80px)}}
+    .dot{animation:pulse 2.5s ease-in-out infinite;} .d2{animation-delay:.6s}.d3{animation-delay:1.2s}.d4{animation-delay:1.8s}
+    @keyframes pulse{0%,100%{opacity:.3;r:3}50%{opacity:1;r:5}}
+  </style>
+  <rect width="1200" height="90" fill="transparent"/>
+  <g class="wave1"><path d="M0 50 C 100 20, 200 80, 300 50 S 500 20, 600 50 S 800 80, 900 50 S 1100 20, 1200 50 S 1400 80, 1500 50" fill="none" stroke="url(#g)" stroke-width="2.5" opacity="0.9" filter="url(#glow)"/></g>
+  <g class="wave2"><path d="M-120 58 C -20 35, 80 82, 180 58 S 380 35, 480 58 S 680 82, 780 58 S 980 35, 1080 58 S 1280 82, 1380 58" fill="none" stroke="#7aa7ff" stroke-width="1.5" opacity="0.45"/></g>
+  <g class="wave3"><path d="M0 42 C 120 65, 240 25, 360 42 S 600 65, 720 42 S 960 25, 1080 42 S 1320 65, 1440 42" fill="none" stroke="#c08bff" stroke-width="1.2" opacity="0.35"/></g>
+  <circle class="dot" cx="150" cy="50" r="3" fill="#7cf7d4" filter="url(#glow)"/>
+  <circle class="dot d2" cx="450" cy="50" r="3" fill="#7aa7ff" filter="url(#glow)"/>
+  <circle class="dot d3" cx="750" cy="50" r="3" fill="#c08bff" filter="url(#glow)"/>
+  <circle class="dot d4" cx="1050" cy="50" r="3" fill="#7cf7d4" filter="url(#glow)"/>
+</svg>
