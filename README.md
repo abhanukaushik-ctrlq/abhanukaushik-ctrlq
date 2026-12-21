@@ -26,10 +26,10 @@
 const bhanu = {
   name: "A. Bhanu Kaushik",
   handle: "abhanukaushik-ctrlq",
-  role: "Developer & Builder",
-  focus: ["Web Development", "Open Source", "AI/ML Experiments", "UI/UX"],
-  currentlyBuilding: "Projects that are practical, polished, and fun",
-  learning: ["Better system design", "Cleaner architecture", "Sharper UX"],
+  role: "B.Tech CSE @ K.R. Mangalam University | Google Student Campus Ambassador",
+  focus: ["AI/ML", "Full-Stack (Python, JS)", "LLMs", "Open Source"],
+  currentlyBuilding: "Practical tools that turn complex problems into simple products",
+  lookingFor: "Winter 2026 research internship (AI/ML / LLM systems / applied ML)",
   motto: "Learn fast. Build real. Improve constantly.",
 };
 ```
@@ -38,10 +38,10 @@ const bhanu = {
 <td width="42%">
 
 ### ⚡ Quick Vibes
-- 🔭 Building things that solve real problems  
-- 🎨 Obsessed with clean, smooth UI  
-- 🌱 Always learning something new  
-- 🤝 Open to cool collaborations  
+- 🔭 Building practical AI/ML + full-stack tools  
+- 🎓 Google Student Campus Ambassador · AMD Developer Builder  
+- 🌱 Learning LLM optimization / quantization & better system design  
+- 🤝 Open to winter research internships & collaborations  
 - 💡 Curious mind, builder mindset  
 
 </td>
@@ -53,9 +53,16 @@ const bhanu = {
 ## 🎯 What I'm Up To
 
 - 🚀 Shipping projects and improving them step by step
-- 🧠 Exploring AI/ML + practical software ideas
-- 🛠️ Contributing and learning through open source
-- ✨ Making interfaces feel alive with thoughtful motion
+- 🧠 Exploring AI/ML, LLM optimization, and practical software ideas
+- 🛠️ Building open source tools people can actually use
+- 🔎 Looking for a **Winter 2026 foreign-university research internship** (AI/ML / LLM systems)
+
+## 🚀 Featured Projects
+
+- **[Link2MP3](https://github.com/abhanukaushik-ctrlq/link-to-mp3)** — Local-first desktop app to turn YouTube/Spotify links into MP3s (Python, privacy-first).
+- **[Omni / Visualise Your Way Out](https://github.com/abhanukaushik-ctrlq/visualise_your_way_out)** — Interactive 2D/3D/polar/parametric math visualizer ([live demo](https://abhanukaushik-ctrlq.github.io/visualise_your_way_out/)).
+- **[Aeonveil-256](https://github.com/abhanukaushik-ctrlq/AEONVEIL-256)** — Local browser-based AES-256-GCM encryption tool.
+- **ML projects** — Housing-price prediction (Kaggle) & real-estate profit modeling (Pandas/Scikit-learn).
 
 <img src="./assets/divider.svg" width="100%" alt="animated divider" />
 
@@ -107,6 +114,17 @@ const bhanu = {
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhanukaushik-ctrlq/abhanukaushik-ctrlq/output/github-contribution-grid-snake.svg" />
     <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/abhanukaushik-ctrlq/abhanukaushik-ctrlq/output/github-contribution-grid-snake-dark.svg" />
   </picture>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="animated divider" />
+
+## 🤝 Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/a-bhanu-kaushik-40b21b41a/"><img src="https://img.shields.io/badge/LinkedIn-A.%20Bhanu%20Kaushik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/abhanukaushik-ctrlq"><img src="https://img.shields.io/badge/GitHub-abhanukaushik--ctrlq-111111?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://x.com/ABhanuKaushik"><img src="https://img.shields.io/badge/X-@ABhanuKaushik-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://bsky.app/profile/bhanukaushik.bsky.social"><img src="https://img.shields.io/badge/Bluesky-bhanukaushik.bsky.social-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" /></a>
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="animated divider" />
